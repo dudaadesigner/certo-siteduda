@@ -1,0 +1,4 @@
+project_id = "yvrrwrgibkfcdfchiead"
+
+[functions.send-briefing]
+verify_jwt = false
